@@ -1,10 +1,16 @@
 {
   "name": "02.weather",
-  "module": "index.ts",
+  "version": "0.1.0",
+  "module": "src/index.ts",
   "type": "module",
   "private": true,
   "scripts": {
-    "typecheck": "bun check"
+    "test": "bun test",
+    "test:watch":"bun test --watch",
+    "build": "bun run test && bun build --compile src/index.ts --outfile dist/weather",
+    "start": "bun run src/index.ts",
+    "typecheck": "bun check",
+    "dev": "bun --watch src/index.ts"
   },
   "devDependencies": {
     "@types/bun": "latest"
